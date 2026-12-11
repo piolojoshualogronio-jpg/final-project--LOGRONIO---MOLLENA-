@@ -1,50 +1,10 @@
 # AI Log
-<!--
-This file is your record of how you worked with AI (Gemini, ChatGPT, or Claude).
-Using AI is allowed. Hiding it is not. This log shows your instructor that YOU
-reviewed, understood, and made decisions about your code.
 
-WHEN to add an entry:
-- Every time you use AI to plan, write, explain, or debug a part of your app.
-- Add the entry right after that step works, BEFORE you commit. Don't write it all at the end.
+## Entry 1: December 11, 2026
 
-HOW to write an entry:
-- Copy the template below and fill it in. Newest entry at the bottom.
-- Write in your own words. Short is fine, but be specific.
-- "What I changed or rejected" is the most important part. Even small changes count:
-  renaming a class, fixing a bug the AI made, simplifying code, or saying no to a suggestion.
-- If you used the AI's code exactly as given, write why it was okay and what you checked.
-
-TEMPLATE (copy from here):
-
-## Entry [#]: [Date]
-- **User story:** [US# and short title]
-- **What I asked:** [Your prompt, or a short summary of it]
-- **What the AI suggested:** [1–2 sentences summarizing the AI's answer]
-- **What I changed or rejected, and why:** [Your decisions in your own words]
-- **How I tested it:** [Which acceptance criteria you checked, and whether each passed]
-- **What I learned:** [One new thing you now understand]
-
-EXAMPLE:
-
-## Entry 3: Nov 20, 2026
-- **User story:** US1: View today's menu
-- **What I asked:** "Show me how to display my menu array as cards on app.html."
-- **What the AI suggested:** A forEach loop that builds the cards with innerHTML.
-- **What I changed or rejected, and why:** Renamed `.item-card` to `.menu-card` to match
-  my CSS. The AI forgot the empty menu case, so I asked for a hint and added a
-  "No dishes today yet" message myself.
-- **How I tested it:** AC1.1 passed (cards show name, photo, price). AC1.3 passed
-  after my fix (empty message shows).
-- **What I learned:** forEach runs the same code once for every item in an array.
-
-Minimum of 5 meaningful AI logs.
--->
-
-## Entry 1: [Date]
-- **User story:**
-- **What I asked:**
-- **What the AI suggested:**
-- **What I changed or rejected, and why:**
-- **How I tested it:**
-- **What I learned:**
+- **User story:** US1 (Report a lost or found item), US2 (View recently posted items and their details), and US3 (Search and filter items). I worked on the acceptance criteria for all three.
+- **What I asked:** I gave the AI the draft acceptance criteria for our three features and asked it to format them for our GitHub `acceptance-criteria.md`. After that, I asked it to rewrite them in the same style as the example in our template (Given / when / then).
+- **What the AI suggested:** The AI rewrote each criterion in the "Given [a situation], when [the user does something], then [this should happen]" format. It added one "what if it goes wrong" criterion to each story: an empty required field when posting (AC1.4), no items posted yet (AC2.4), and no search results (AC3.4). It also suggested messages such as "No items posted yet." and "No items found."
+- **What I changed or rejected, and why:** [Write your own answer here. For example: which criteria or messages you kept, edited, or removed, and why. Check that the wording matches what our app actually does.]
+- **How I tested it:** [Write your own answer here. For example: you checked each criterion against app.html, or asked a classmate whether they could test each one and agree it passes or fails.]
+- **What I learned:** [Write your own answer here. For example: what makes an acceptance criterion testable, and why it helps to include a case where something goes wrong.]
