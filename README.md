@@ -1,31 +1,32 @@
-# [App Name]
-<!-- About your app: what does your app do? Example: "Today's carinderia menu and orders, without paper." -->
+# NBSC Lost and Found Things System
+A front-end web application prototype that helps students, teachers, and school staff report, search, and track lost or found belongings inside the school, all in one organized place.
 
 ## Problem
-<!-- 1–2 sentences in bulleted form. Keep it direct. What everyday problem does your app solve? Who has this problem, and where?
-Example: Carinderia owners in Manolo Fortich write orders on paper and lose track during lunch rush. -->
+- Lost item inquiries posted in group chats get buried under many messages, making missing belongings hard to track.
+- Informal reports often lack the details needed to accurately identify a lost item.
+- Students who find lost items often don't know where or how to report them.
 
 ## Target Users
-<!-- List 1–2 types of people who will use your app. Be specific.
-Example: Carinderia owners; customers ordering for pickup -->
+- Students and teachers who lose belongings on campus
+- School staff and finders who want to report or return found items
 
 ## Solution
-<!-- Add your solution -->
+- Dedicated forms for reporting lost or found items with a name, category, location, date, description, contact information, and picture.
+- Built-in search and category filtering to quickly check for missing belongings on both phones and computers.
+- A unified homepage showing recently posted items as cards, with full item details accessible in one place.
 
 ## Main Feature
-<!-- The ONE thing your app must do. If you removed everything else, what's left?
-Example: Customers view today's menu; the owner adds and tracks orders. -->
+Users post a lost or found item through a simple form, and everyone can browse, search, and filter the recently posted items in one central feed.
 
 ## Pages
-<!-- List 3–5 pages and one line on what each page shows. Homepage and App page are required. -->
-- Homepage:
-- App page:
-- Cart or Subscription page:
-- 
+- Homepage: Shows the "I Lost Something" and "I Found Something" buttons, a search bar, category filters, and recently posted items as cards (picture, name, location, date).
+- App page (Report form): Form with Item Name, Category, Location, Date, Description, Contact Information (Email or Messenger), and Picture upload, plus a "Post Item" button.
+- Item details page: Full details of a selected item, including its description and contact information.
+- Search and filter results: Updates the item cards to show only items matching the keyword or category (ID/Card, wallets, phones, keys, USBs, school supplies).
 
 ## Team
-<!-- Name – role. Example: Juan Dela Cruz – Developer -->
-- 
+- Piolo Joshua Logronio – Developer
+- Axel Mollena – Developer
 
 ## Live Link
-<!-- Add your GitHub Pages link once deployed. -->
+<!-- Add your GitHub Pages link once deployed, e.g. https://your-username.github.io/your-repo/ -->
