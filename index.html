@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NBSC Lost and Found Things System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="#" class="logo" id="navLogo">NBSC lost &amp; found</a>
+    <div class="nav-right">
+      <button type="button" class="bell" id="bellBtn" aria-label="Notifications">
+        🔔<span id="bellCount" class="bell-count" hidden>0</span>
+      </button>
+      <a href="#" class="nav-link" id="navHome">Home</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1>NBSC lost and found things system</h1>
+    <p>A simple website for NBSC students to report lost or found belongings such as IDs, wallets, phones, keys, USBs, and school supplies.</p>
+    <div class="actions">
+      <button class="btn btn-lost" data-type="lost">I Lost Something</button>
+      <button class="btn btn-found" data-type="found">I Found Something</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Recently Posted Items</h2>
+    <div class="filters">
+      <input type="search" id="search" placeholder="Search by name, location, or description...">
+      <select id="filterCategory">
+        <option value="All">All Categories</option>
+      </select>
+      <select id="filterType">
+        <option value="All">Lost &amp; Found</option>
+        <option value="lost">Lost only</option>
+        <option value="found">Found only</option>
+        <option value="returned">Returned only</option>
+      </select>
+      <button type="button" id="clearBtn" class="btn-clear">Clear Filters</button>
+    </div>
+    <p id="count" class="count"></p>
+    <div id="feed" class="feed"></div>
+    <p id="empty" class="empty" hidden>No items found.</p>
+  </main>
+
+  <!-- Report form modal -->
+  <div id="formModal" class="modal" hidden>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="formTitle">Report a Lost Item</h3>
+        <button type="button" class="close" data-close>&times;</button>
+      </div>
+      <form id="itemForm">
+        <label>Item Name
+          <input type="text" id="name" placeholder="Example: Black Wallet" required>
+        </label>
+        <label>Category
+          <select id="category" required></select>
+        </label>
+        <label>Location
+          <input type="text" id="location" placeholder="Example: NBSC Library" required>
+        </label>
+        <label>Date
+          <input type="date" id="date" required>
+        </label>
+        <label>Description
+          <textarea id="description" rows="3" placeholder="Describe the item..." required></textarea>
+        </label>
+        <label>Contact Information
+          <input type="text" id="contact" placeholder="Email or Messenger" required>
+        </label>
+        <label>Picture
+          <input type="file" id="picture" accept="image/*">
+        </label>
+        <button type="submit" class="btn btn-post">Post Item</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Details modal -->
+  <div id="detailModal" class="modal" hidden>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="dName"></h3>
+        <button type="button" class="close" data-close>&times;</button>
+      </div>
+      <img id="dImg" class="detail-img" alt="">
+      <p><span id="dBadge" class="badge"></span> <span id="dStatus" class="badge returned" hidden>Returned</span> <span id="dCat"></span></p>
+      <p><strong>Location:</strong> <span id="dLoc"></span></p>
+      <p><strong>Date:</strong> <span id="dDate"></span></p>
+      <p><strong>Description:</strong> <span id="dDesc"></span></p>
+      <p><strong>Contact:</strong> <span id="dContact"></span></p>
+
+      <div class="detail-actions" id="dActions">
+        <button type="button" id="respondBtn" class="btn btn-respond"></button>
+        <button type="button" id="resolveBtn" class="btn btn-resolve">✅ Mark as Returned</button>
+      </div>
+
+      <div id="dMatchesBox" class="sub-box" hidden>
+        <h4>⚠ Possible matches</h4>
+        <div id="dMatches"></div>
+      </div>
+
+      <div id="dClaimsBox" class="sub-box" hidden>
+        <h4>📩 Responses</h4>
+        <div id="dClaims"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Respond modal ("I found this" / "This is mine") -->
+  <div id="respondModal" class="modal" hidden>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="respondTitle">Send a response</h3>
+        <button type="button" class="close" data-close>&times;</button>
+      </div>
+      <form id="respondForm">
+        <label>Your Name
+          <input type="text" id="rName" placeholder="Your full name" required>
+        </label>
+        <label>Your Contact (email or Messenger)
+          <input type="text" id="rContact" placeholder="How can they reach you?" required>
+        </label>
+        <label>Message
+          <textarea id="rMsg" rows="3" placeholder="Where is the item now? Any proof it is yours?" required></textarea>
+        </label>
+        <button type="submit" class="btn btn-post">Send Response</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Notifications modal -->
+  <div id="notifModal" class="modal" hidden>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3>🔔 Notifications</h3>
+        <button type="button" class="close" data-close>&times;</button>
+      </div>
+      <div id="notifList"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <footer>NBSC Lost and Found &copy; 2026 &middot; Logronio &amp; Mollena</footer>
+  <script src="script.js"></script>
+</body>
+</html>
